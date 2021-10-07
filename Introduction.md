@@ -1,13 +1,13 @@
-1	Introduction
+# 1	Introduction
 
 Increment Clicker adalah game yang bertujuam untuk mengklik sebanyak – banyaknya agar dapat mendapatkan uang untuk mengupgrade jobnya agar menambahkan nilai dari click jadi bisa menghasilkan gold lebih banyak lagi.
 
-1.1	Purpose & Objective
+## 1.1	Purpose & Objective
 
 Mendapatkan gold sebanyak banyaknya agar bisa mengupgrade job menjadi sangat tinggi dan terlihat hebat dan kaya.
 	Tujuan dari game ini hanyalah untuk memamerkan banyak gold yang dipunya dari click dan job yang ada.
 
-1.2	Project Scope
+## 1.2	Project Scope
 
 
 Pada game ini akan diimplementasikan hal sebagai berikut:
