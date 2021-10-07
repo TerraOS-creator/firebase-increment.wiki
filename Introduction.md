@@ -14,4 +14,4 @@ Pada game ini akan diimplementasikan hal sebagai berikut:
 Fitur add gold dengan cara click agar bisa mendapat gold dengan value yang sudah di tetapkan.  
 Fitur cloud save dan local save untuk menyimpan data bisa di local maupun cloud jika data local hilang.  
 Fitur upgrade job yang bisa menambahkan jumlah gold yang ditambahkan saat click.  
-Fitur achievement akan memunculkan achievement ketika berhasil mengunlokc job.
+Fitur achievement akan memunculkan achievement ketika berhasil mengunlock job.
